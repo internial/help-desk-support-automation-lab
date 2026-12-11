@@ -1,0 +1,6 @@
+asset_tag,device_type,manufacturer,model,serial_number,assigned_to,department,status,assigned_date,mdm_enrolled,mdm_record_updated,sortly_updated,last_action,last_action_date,notes
+PEG-LAB-001,Laptop,Dell,Latitude 5450,SYNTH-0001,Alex Morgan,Field Operations,Assigned,2026-01-12,Yes,Yes,Yes,Issued to new hire,2026-01-12,Fictional training record
+PEG-LAB-002,Mobile,Apple,iPhone 15,SYNTH-0002,Jordan Lee,Field Operations,Assigned,2026-01-15,Yes,Yes,Yes,Issued to new hire,2026-01-15,Fictional training record
+PEG-LAB-003,Laptop,HP,EliteBook 840,SYNTH-0003,Unassigned,IT Spare Pool,In Stock,,No,Yes,Yes,Returned and wiped,2026-03-01,Fictional training record; ready for reissue
+PEG-LAB-004,Mobile,Samsung,Galaxy S24,SYNTH-0004,Casey Park,Field Operations,Replacement Pending,2026-02-03,Yes,Yes,Yes,Insurance replacement requested,2026-03-04,Fictional training record; cracked screen reported
+PEG-LAB-005,Monitor,Dell,P2425H,SYNTH-0005,Riley Chen,Engineering,Assigned,2026-02-10,N/A,Yes,Yes,Peripheral replaced,2026-03-01,Fictional training record
