@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jira Practice Example - HD-002</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; background:#f4f5f7; color:#172b4d; margin:0; padding:24px; }
+  .banner { background:#fff7d6; border:1px solid #f5cd47; color:#6b4f00; padding:10px 14px; border-radius:6px; margin-bottom:16px; font-weight:600; }
+  .wrap { max-width: 1100px; margin: 0 auto; }
+  .top { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; margin-bottom:16px; }
+  .crumb { color:#6b778c; font-size:13px; margin-bottom:6px; }
+  h1 { margin:0; font-size:28px; line-height:1.2; }
+  .key { color:#0052cc; font-weight:700; font-size:14px; margin-bottom:6px; }
+  .layout { display:grid; grid-template-columns: 2fr 1fr; gap:16px; }
+  .card { background:#fff; border:1px solid #dfe1e6; border-radius:8px; padding:18px; box-shadow:0 1px 1px rgba(9,30,66,.08); }
+  .section { margin-top:18px; }
+  .section h2 { font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:#42526e; margin:0 0 8px; }
+  .box { background:#fafbfc; border:1px solid #ebecf0; border-radius:6px; padding:12px; line-height:1.5; white-space:pre-wrap; }
+  .meta-row { display:flex; justify-content:space-between; gap:12px; padding:10px 0; border-bottom:1px solid #ebecf0; font-size:14px; }
+  .meta-row:last-child { border-bottom:none; }
+  .label { color:#6b778c; }
+  .value { font-weight:600; text-align:right; }
+  .pill { display:inline-block; padding:4px 10px; border-radius:999px; font-size:12px; font-weight:700; }
+  .progress { background:#deebff; color:#0747a6; }
+  .high { background:#ffebe6; color:#bf2600; }
+  .note { margin-top:16px; color:#6b778c; font-size:12px; }
+  ul { margin:8px 0 0 20px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="banner">PRACTICE EXAMPLE (NOT A REAL COMPANY JIRA TICKET) — Fictional data for portfolio</div>
+    <div class="top">
+      <div>
+        <div class="crumb">Projects / IT Help Desk (Practice) / HD-002</div>
+        <div class="key">HD-002</div>
+        <h1>Employee cannot connect to VPN</h1>
+      </div>
+      <div><span class="pill progress">In Progress</span></div>
+    </div>
+    <div class="layout">
+      <div class="card">
+        <div class="section" style="margin-top:0">
+          <h2>Issue details</h2>
+          <div class="box">Remote user reported they could not connect to VPN before a field visit.
+Error shown: "Connection timed out".
+Business impact: User could not access internal resources while remote.</div>
+        </div>
+        <div class="section">
+          <h2>Troubleshooting steps</h2>
+          <div class="box">1. Confirmed the user had internet access.
+2. Checked DNS and tested name lookup.
+3. Tested on another network/hotspot.
+4. Collected VPN error message and time of issue.
+5. Confirmed the account was active.
+6. Escalated for network/VPN gateway check.</div>
+        </div>
+        <div class="section">
+          <h2>Resolution / current status</h2>
+          <div class="box">Current status: In Progress (waiting on network/VPN gateway check).
+Temporary workaround: User connected through mobile hotspot to continue urgent work.
+User confirmation: Not yet (issue not fully resolved).</div>
+        </div>
+        <div class="section">
+          <h2>Root cause & prevention</h2>
+          <div class="box">Likely cause (under investigation): VPN gateway or network-side issue.
+Prevention/follow-up:
+- Document VPN error codes and quick checks.
+- Add hotspot fallback step to the support runbook.
+- Escalate repeated VPN failures to the Automation/Systems team.</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="section" style="margin-top:0">
+          <h2>Ticket details</h2>
+          <div class="meta-row"><span class="label">Type</span><span class="value">Service Request</span></div>
+          <div class="meta-row"><span class="label">Category</span><span class="value">Networking / VPN</span></div>
+          <div class="meta-row"><span class="label">Priority</span><span class="value"><span class="pill high">High</span></span></div>
+          <div class="meta-row"><span class="label">Status</span><span class="value">In Progress</span></div>
+          <div class="meta-row"><span class="label">Reporter</span><span class="value">Jordan Lee (fictional)</span></div>
+          <div class="meta-row"><span class="label">Assignee</span><span class="value">IT Support</span></div>
+          <div class="meta-row"><span class="label">Affected device</span><span class="value">PEG-LAB-002 (Mobile)</span></div>
+          <div class="meta-row"><span class="label">Reported</span><span class="value">2026-03-03</span></div>
+          <div class="meta-row"><span class="label">Documentation</span><span class="value">Complete</span></div>
+        </div>
+        <div class="section">
+          <h2>What this shows</h2>
+          <ul>
+            <li>Clear problem description</li>
+            <li>Troubleshooting steps recorded</li>
+            <li>Status and workaround documented</li>
+            <li>Cause/prevention noted</li>
+          </ul>
+        </div>
+        <div class="note">Created as a portfolio practice example. No real company data.</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
