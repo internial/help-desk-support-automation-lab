@@ -43,8 +43,6 @@ A simple, hands-on portfolio project for a Help Desk / IT Support role. It shows
 | Microsoft 365 / OneDrive / SharePoint exercises | **Practice/template** (needs authorized test account) | `documentation/microsoft-365-lab.md` |
 | MDM / Sortly device workflow | **Practice/template** (no live system connected) | `documentation/device-lifecycle-workflow.md`, `inventory/device-inventory.csv` |
 
-> Honesty note: This repo uses **fictional data**. Do not claim real M365/Jira/Intune/Sortly admin work unless you actually did it.
-
 ## Quick start (fastest)
 
 ### 1) On macOS/Linux (run now)
