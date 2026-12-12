@@ -4,6 +4,28 @@ A simple, hands-on portfolio project for a Help Desk / IT Support role. It shows
 
 **Built for job skills like:** help desk support, Jira-style ticket documentation, Windows troubleshooting, Microsoft 365/OneDrive/SharePoint support, testing/debugging, recurring-issue reporting, mobile device lifecycle tracking, and clear process documentation.
 
+## For hiring managers (quick view)
+- **What I actually ran:** an automatic check that passed, plus a ticket summary/trends report that shows common problems and what still needs follow-up.
+- **What this shows:** clear ticket notes (problem, steps tried, fix, cause, prevention), Windows troubleshooting scripts, device tracking, and simple process-improvement ideas.
+- **Honest note:** this uses **fictional practice data**. Jira/Microsoft 365/device-system items are shown as practice examples unless I did them in a real system.
+
+## Proof (screenshots)
+
+### Automatic check passed
+![Automatic check passed](screenshots/macos-auto-check-passed.png)
+
+### Ticket trends (common problems)
+![Ticket trends category breakdown](screenshots/ticket-trends-category-breakdown.png)
+
+### Open tickets and recommended actions
+![Open tickets and recommended actions](screenshots/ticket-trends-open-tickets-and-recommendations.png)
+
+### Jira ticket example (practice)
+![Jira practice ticket example](screenshots/Jira%20%28Practice%20Examples%29/jira-ticket-example-hd-002.png)
+
+### Device tracking list
+![Device inventory tracking](screenshots/device-inventory-tracking.png)
+
 ## What this project shows (plain language)
 - **Ticket handling:** sample tickets with issue details, troubleshooting steps, resolution, root cause, and prevention notes.
 - **Windows troubleshooting:** PowerShell scripts that collect system, network, and disk info (read-only).
