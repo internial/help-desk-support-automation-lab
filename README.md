@@ -4,6 +4,13 @@ A simple, hands-on portfolio project for a Help Desk / IT Support role. It shows
 
 **Built for job skills like:** help desk support, Jira-style ticket documentation, Windows troubleshooting, Microsoft 365/OneDrive/SharePoint support, testing/debugging, recurring-issue reporting, mobile device lifecycle tracking, and clear process documentation.
 
+## What this project shows (plain language)
+- **Ticket handling:** sample tickets with issue details, troubleshooting steps, resolution, root cause, and prevention notes.
+- **Windows troubleshooting:** PowerShell scripts that collect system, network, and disk info (read-only).
+- **Repeat-issue reporting:** Python script that summarizes tickets and points out common problems.
+- **Device tracking:** inventory and a simple process for issuing, replacing, and returning devices (including MDM/Sortly record updates).
+- **Clear documentation:** runbooks, templates, equipment policy, and test results.
+
 ## For hiring managers (quick view)
 - **What I actually ran:** an automatic check that passed, plus a ticket summary/trends report that shows common problems and what still needs follow-up.
 - **What this shows:** clear ticket notes (problem, steps tried, fix, cause, prevention), Windows troubleshooting scripts, device tracking, and simple process-improvement ideas.
@@ -25,13 +32,6 @@ A simple, hands-on portfolio project for a Help Desk / IT Support role. It shows
 
 ### Device tracking list
 ![Device inventory tracking](screenshots/device-inventory-tracking.png)
-
-## What this project shows (plain language)
-- **Ticket handling:** sample tickets with issue details, troubleshooting steps, resolution, root cause, and prevention notes.
-- **Windows troubleshooting:** PowerShell scripts that collect system, network, and disk info (read-only).
-- **Repeat-issue reporting:** Python script that summarizes tickets and points out common problems.
-- **Device tracking:** inventory and a simple process for issuing, replacing, and returning devices (including MDM/Sortly record updates).
-- **Clear documentation:** runbooks, templates, equipment policy, and test results.
 
 ## What I actually ran vs. what is practice
 | Area | Status | Evidence |
