@@ -112,12 +112,3 @@ screenshots/      Your screenshots for portfolio evidence
 - Redact usernames, device names, IP addresses, serials, and emails before sharing reports/screenshots.
 - Mark simulated work clearly.
 
-## Project status checklist
-- [x] Python ticket report + trends generated locally
-- [x] Validation/run summary generated locally
-- [x] Ticket examples include troubleshooting/resolution/prevention notes
-- [x] Device lifecycle and equipment policy docs added
-- [ ] Run and capture Windows PowerShell diagnostics (needs Windows)
-- [ ] Create Jira test project/screenshots (needs Jira access)
-- [ ] Complete M365/OneDrive/SharePoint screenshots (needs authorized test account)
-- [ ] Add screenshots to `screenshots/` and tailor README claims to what you actually did
